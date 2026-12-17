@@ -29,9 +29,11 @@ CREATE TABLE developer (
 );
 
 INSERT INTO proyek (id_proyek, nama_proyek, client, budget) VALUES
-    ('PRJ01', 'Sistem Parkir QR', 'DTETI UGM', 25000000),
-    ('PRJ02', 'Web Company Profile', 'PT Nusantara Digital', 18000000),
-    ('PRJ03', 'E-Commerce UMKM', 'Koperasi Jogja', 35000000);
+    ('PRJ01', 'Sistem Parkir QR', 'Dinas Perhubungan', 15000000),
+    ('PRJ02', 'Web Company Profile', 'CV Sejahtera', 8000000),
+    ('PRJ03', 'E-Commerce Startup', 'PT Maju Mundur', 100000000),
+	('PRJ04', 'AI Fraud Detection', 'Unicorn Fintech', 150000000),
+	('PRJ05', 'IOT Agriculture App', 'Tani Maju Indonesia', 25000000);
 
 INSERT INTO status (id_status, nama_status) VALUES
     ('ST01', 'Fulltime'),
@@ -146,5 +148,5 @@ EXCEPTION WHEN OTHERS THEN
 END;
 $$;
 
-SELECT dev_insert('Budi Santoso', 'PRJ01', 'ST01', 8, 2, 70, 6400000);
-SELECT dev_insert('Siti Aminah',  'PRJ02', 'ST02', 6, 1, 88.89, 3000000);
+SELECT dev_insert('Afiq Mirza', 'PRJ01', 'ST01', 8, 2, 70, 6400000);
+SELECT dev_insert('Muhammad Choiruzan',  'PRJ02', 'ST02', 6, 1, 88.89, 3000000);

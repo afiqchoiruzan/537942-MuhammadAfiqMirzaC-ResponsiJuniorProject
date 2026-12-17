@@ -8,9 +8,9 @@ namespace ResponsiJunproApp.Repositories
 
         public DatabaseConnection()
         {
-            ConnString = "Host=localhost;Port=5432;Username=postgres;Password=postgres;Database=responsi_junpro";
+            ConnString = "Host=localhost;Port=5432;Username=postgres;Password=informatika;Database=Responsi";
         }
-
+        
         public DatabaseConnection(string customConnString)
         {
             ConnString = customConnString;
